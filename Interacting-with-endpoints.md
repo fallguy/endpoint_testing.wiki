@@ -1,8 +1,8 @@
 Queries: 
-GET - Reads
-PUT - Updates
-POST - Inserts New
-DELETE - Deletes 
+* GET - Reads
+* PUT - Updates
+* POST - Inserts New
+* DELETE - Deletes 
 
 Surveys:
 * `awsmobile cloud-api invoke surveysCRUD GET /survey`
