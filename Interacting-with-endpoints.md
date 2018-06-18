@@ -5,7 +5,7 @@ Queries:
 * DELETE - Deletes 
 
 Surveys:
-* `awsmobile cloud-api invoke surveysCRUD GET /survey`
+* `awsmobile cloud-api invoke surveysCRUD GET /surveys`
 * `awsmobile cloud-api invoke surveysCRUD POST /surveys '{"body": {"category": "happiness","widgets": "Mood Slider", "id": "1", "question": "Learn more Amplify"}}'`
 
 Notifications:
