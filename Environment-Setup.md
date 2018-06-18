@@ -20,9 +20,9 @@ Setup aws credentials:
   * [Set region to `us-west-1`]
 
 Initialize the aws backend:
-*`awsmobile init 4b0c9621-c451-4e3f-98c4-70c47485d45d`
+* `awsmobile init 4b0c9621-c451-4e3f-98c4-70c47485d45d`
 
 [Follow the commands in your terminal]
 
 Start the application:
-*`npm start`
+* `npm start`
