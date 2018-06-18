@@ -1,4 +1,4 @@
-Clone down the repo:
+Clone down the repo:``
 `git clone https://github.com/fallguy/endpoint_testing.git`
 
 Go into the root directory:
@@ -24,5 +24,5 @@ Initialize the aws backend:
 
 [Follow the commands in your terminal]
 
-If aws-export.js is located in your root directory:
-`mv aws-export.js src/`
+Start the application:
+`npm start`
