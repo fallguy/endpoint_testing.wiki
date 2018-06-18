@@ -10,6 +10,7 @@ Install npm:
 * `npm install`
 * `npm install --save react-router-dom`
 * `npm install --save aws-amplify`
+* `npm install --save aws-amplify-react`
 * `npm install -g awsmobile-ci`
 
 Setup aws credentials:
