@@ -5,10 +5,10 @@ Go into the root directory:
 `cd endpoint_testing`
 
 Install npm:
-`npm install`
-`npm install --save react-router-dom`
-`npm install --save aws-amplify`
-`npm install -g awsmobile-ci`
+* `npm install`
+* `npm install --save react-router-dom`
+* `npm install --save aws-amplify`
+* `npm install -g awsmobile-ci`
 
 Setup aws credentials:
 'awsmobile configure`
