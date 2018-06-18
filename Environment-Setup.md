@@ -4,7 +4,7 @@ Clone down the repo:
 Go into the root directory:
 `cd endpoint_testing`
 
-For reference: https://aws.github.io/aws-amplify/media/quick_start
+For installation reference: https://aws.github.io/aws-amplify/media/quick_start
 
 Install npm:
 * `npm install`
