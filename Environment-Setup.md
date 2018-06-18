@@ -15,7 +15,7 @@ Install npm:
 
 Setup aws credentials:
 * `awsmobile configure`
-**  [Add your access key]
+** [Add your access key]
 ** [Add your secret access key]
 ** [Set region to `us-west-1`]
 
